@@ -1,10 +1,11 @@
 cask "multifirefox-ng" do
+  version "3.0.0"
+  sha256 "<sha256 of the release zip>"
+
+  url "https://github.com/Weltraumschaf/MultiFirefox/releases/download/v#{version}/MultiFirefoxNG-#{version}.zip"
   name "MultiFirefox"
   desc "Launch different Firefox versions with different profiles"
   homepage "https://github.com/Weltraumschaf/MultiFirefox"
-  url "https://github.com/Weltraumschaf/MultiFirefox/releases/download/v#{version}/MultiFirefoxNG-#{version}.zip"
-  version "3.0.0"
-  sha256 "<sha256 of the release zip>"
 
   livecheck do
     url "https://weltraumschaf.github.io/MultiFirefox/appcast.xml"
