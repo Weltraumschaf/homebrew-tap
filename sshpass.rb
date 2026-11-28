@@ -3,8 +3,7 @@
 class Sshpass < Formula
   desc "Non-interactive ssh password authentication"
   homepage "http://sourceforge.net/projects/sshpass"
-  url "https://downloads.sourceforge.net/projects/sshpass/files/sshpass/1.10/sshpass-#{version}.tar.gz"
-  version "1.10"
+  url "https://downloads.sourceforge.net/projects/sshpass/files/sshpass/1.10/sshpass-1.10.tar.gz"
   sha256 "ad1106c203cbb56185ca3bad8c6ccafca3b4064696194da879f81c8d7bdfeeda"
 
   def install
@@ -16,6 +15,6 @@ class Sshpass < Formula
   end
 
   test do
-    system "sshpass"
+    assert_match "sshpass #{version}", shell_output("#{bin}/sshpass -V")
   end
 end
