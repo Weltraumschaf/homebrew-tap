@@ -13,18 +13,18 @@ cask "multifirefox-ng" do
   end
 
   auto_updates true
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "MultiFirefoxNG.app"
 
-  postflight do
+  postflight_steps do
     system_command "/usr/bin/xattr",
                    args: ["-dr", "com.apple.quarantine", "#{appdir}/MultiFirefoxNG.app"]
   end
 
   zap trash: [
-    "~/Library/Preferences/de.weltraumschaf.MultiFirefox.plist",
     "~/Library/Caches/de.weltraumschaf.MultiFirefox",
+    "~/Library/Preferences/de.weltraumschaf.MultiFirefox.plist",
   ]
 
   caveats <<~EOS
