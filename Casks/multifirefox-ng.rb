@@ -19,8 +19,7 @@ cask "multifirefox-ng" do
 
   postflight_steps do
     run "/usr/bin/xattr",
-        args: ["-dr", "com.apple.quarantine", "MultiFirefoxNG.app"],
-        base: :appdir
+        args: ["-dr", "com.apple.quarantine", "{{appdir}}/MultiFirefoxNG.app"]
   end
 
   zap trash: [
