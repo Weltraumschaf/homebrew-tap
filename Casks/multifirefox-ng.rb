@@ -1,6 +1,6 @@
 cask "multifirefox-ng" do
   version "3.0.0"
-  sha256 "<sha256 of the release zip>"
+  sha256 "eba581e57e3141604bdd51fbed383e4ba5a32519ab1afcece3759d35b4a96bd9"
 
   url "https://github.com/Weltraumschaf/MultiFirefox/releases/download/v#{version}/MultiFirefoxNG-#{version}.zip"
   name "MultiFirefox"
